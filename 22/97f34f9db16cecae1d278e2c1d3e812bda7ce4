@@ -1,0 +1,28 @@
+apps/fabro-web/app/components/runs-list/row-actions-menu.test.tsx
+  s_4fcb1fcee9b616::t_13339b4ec8bf1b 1-113
+apps/fabro-web/app/lib/run-actions.ts
+  s_4fcb1fcee9b616::t_c671f27a2f14f0 158-167
+apps/fabro-web/app/lib/run-actions.test.ts
+  s_4fcb1fcee9b616::t_2fb740eda07ae9 413-419
+  s_4fcb1fcee9b616::t_be0afb999fb561 17
+apps/fabro-web/app/components/runs-list/row-actions-menu.tsx
+  s_4fcb1fcee9b616::t_415b6e3e9927df 43
+  s_4fcb1fcee9b616::t_f1b53d31f66eed 14
+  s_4fcb1fcee9b616::t_9f31d167770f00 44-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "2297f34f9db16cecae1d278e2c1d3e812bda7ce4",
+  "prompts": {},
+  "sessions": {
+    "s_4fcb1fcee9b616": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6c21d5fe-6cbc-43ff-92ca-919cd432ce24",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "ALIHAN DIKEL <alihan.dikel@turkcell.com.tr>"
+    }
+  }
+}
