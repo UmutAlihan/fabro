@@ -1,0 +1,36 @@
+apps/fabro-web/app/components/playground/state/build-manifest.ts
+  s_4fcb1fcee9b616::t_17789bd4374bd0 25-44
+  s_4fcb1fcee9b616::t_fa912a851f7f6d 88
+apps/fabro-web/app/components/playground/ui/save-to-runs-button.tsx
+  s_4fcb1fcee9b616::t_06d261f95ead2f 1-112
+apps/fabro-web/app/components/playground/files/render-toml.test.ts
+  s_4fcb1fcee9b616::t_6b8e625d48bcc9 7-10,24,33-34
+  s_4fcb1fcee9b616::t_924b0538dfa5ec 35
+apps/fabro-web/app/components/playground/files/render-toml.ts
+  s_4fcb1fcee9b616::t_271927d5ed22bd 15-19,34-38,48-49
+  s_4fcb1fcee9b616::t_c08b62c0e69b52 50
+apps/fabro-web/app/components/playground/state/build-manifest.test.ts
+  s_4fcb1fcee9b616::t_ad9c2ae4ae7313 38-52
+apps/fabro-web/app/components/playground/ui/save-to-runs-button.test.tsx
+  s_4fcb1fcee9b616::t_1804e1a2a13ab1 129
+  s_4fcb1fcee9b616::t_f78be2ef40efc8 1-128,130-132
+apps/fabro-web/app/components/playground/playground.tsx
+  s_4fcb1fcee9b616::t_3b6b6c409678b8 117
+  s_4fcb1fcee9b616::t_2f515775677356 17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "8067b18e04afbb26409597254ff61c25bced9eea",
+  "prompts": {},
+  "sessions": {
+    "s_4fcb1fcee9b616": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6c21d5fe-6cbc-43ff-92ca-919cd432ce24",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "ALIHAN DIKEL <alihan.dikel@turkcell.com.tr>"
+    }
+  }
+}
