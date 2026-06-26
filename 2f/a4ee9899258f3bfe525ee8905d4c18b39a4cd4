@@ -1,0 +1,21 @@
+apps/fabro-web/app/components/playground/ui/run-for-real-modal.test.tsx
+  s_4fcb1fcee9b616::t_ff2afaaf18187b 1-131
+apps/fabro-web/app/components/playground/ui/run-for-real-modal.tsx
+  s_4fcb1fcee9b616::t_124439ddfb4923 52-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "2fa4ee9899258f3bfe525ee8905d4c18b39a4cd4",
+  "prompts": {},
+  "sessions": {
+    "s_4fcb1fcee9b616": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6c21d5fe-6cbc-43ff-92ca-919cd432ce24",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "ALIHAN DIKEL <alihan.dikel@turkcell.com.tr>"
+    }
+  }
+}
